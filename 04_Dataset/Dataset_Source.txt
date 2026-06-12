@@ -1,0 +1,40 @@
+DATASET SOURCE
+==============
+
+Nama dataset : Water Potability
+Sumber       : Kaggle
+Link utama   : https://www.kaggle.com/datasets/adityakadiwal/water-potability
+Mirror (raw) : https://raw.githubusercontent.com/rene-gith/water-potability/main/water_potability.csv
+Tanggal akses: 12 Juni 2026
+Lisensi      : cek halaman Kaggle (umumnya CC0 / public) sebelum dipublikasikan
+
+KARAKTERISTIK (terverifikasi langsung dari file, 12 Juni 2026)
+--------------------------------------------------------------
+Jumlah baris : 3276
+Jumlah kolom : 10  (9 fitur + 1 target)
+Task         : Binary classification (supervised)
+Target       : Potability  -> 0 = tidak layak minum, 1 = layak minum
+
+FITUR (semua numerik):
+  1. ph
+  2. Hardness
+  3. Solids
+  4. Chloramines
+  5. Sulfate
+  6. Conductivity
+  7. Organic_carbon
+  8. Trihalomethanes
+  9. Turbidity
+
+MISSING VALUES (penting untuk metode):
+  ph              : 491 baris (15.0%)
+  Sulfate         : 781 baris (23.8%)
+  Trihalomethanes : 162 baris ( 4.9%)
+  Total baris dengan >=1 missing: 1265 (38.6%)
+  -> Catatan: kalau pakai listwise deletion, 38.6% data hilang. Ini titik
+     metodologis utama (strategi imputasi), bukan imbalance.
+
+CLASS BALANCE:
+  class 0 (tidak layak): 1998 (61.0%)
+  class 1 (layak)      : 1278 (39.0%)
+  Rasio                : 1.56 : 1  (imbalance RINGAN, jangan di-overclaim)

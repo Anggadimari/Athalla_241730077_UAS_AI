@@ -1,0 +1,10 @@
+Classification Report — XGBoost (Optuna)
+==================================================
+              precision    recall  f1-score   support
+
+ Tidak Layak       0.67      0.93      0.78       400
+ Layak Minum       0.72      0.28      0.40       256
+
+    accuracy                           0.68       656
+   macro avg       0.69      0.60      0.59       656
+weighted avg       0.69      0.68      0.63       656

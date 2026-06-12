@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Dataset raw (terlalu besar, unduh manual)
+04_Dataset/Raw_Dataset/*.csv
+
+# Model besar (optional — bisa di-include jika <100MB total)
+# 06_Model/rf_optuna.pkl
+# 06_Model/voting_ensemble.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Paper PDFs (terlalu besar untuk GitHub)
+01_Paper/*.pdf
+11_Turnitin/*.pdf
+10_Presentasi/*.pptx
+09_Draft_IEEE/*.docx
+09_Draft_IEEE/*.pdf

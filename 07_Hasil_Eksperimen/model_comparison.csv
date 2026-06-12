@@ -1,0 +1,6 @@
+Model,Accuracy,F1-Score,ROC-AUC,Train Time (s)
+XGBoost (Optuna),0.6753,0.4,0.6782,0.12
+Voting Ensemble,0.6753,0.4,0.6771,0.6
+Random Forest (Optuna),0.6753,0.41,0.6708,0.46
+Decision Tree,0.6006,0.4739,0.5755,0.03
+Logistic Regression,0.6098,0.0,0.5483,0.04

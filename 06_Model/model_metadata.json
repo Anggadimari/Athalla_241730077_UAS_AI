@@ -1,0 +1,47 @@
+{
+  "best_model_name": "XGBoost (Optuna)",
+  "best_model_file": "xgb_optuna.pkl",
+  "metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.6098,
+      "f1_score": 0.0,
+      "roc_auc": 0.5483,
+      "train_time_s": 0.04
+    },
+    "Decision Tree": {
+      "accuracy": 0.6006,
+      "f1_score": 0.4739,
+      "roc_auc": 0.5755,
+      "train_time_s": 0.03
+    },
+    "Random Forest (Optuna)": {
+      "accuracy": 0.6753,
+      "f1_score": 0.41,
+      "roc_auc": 0.6708,
+      "train_time_s": 0.46
+    },
+    "XGBoost (Optuna)": {
+      "accuracy": 0.6753,
+      "f1_score": 0.4,
+      "roc_auc": 0.6782,
+      "train_time_s": 0.12
+    },
+    "Voting Ensemble": {
+      "accuracy": 0.6753,
+      "f1_score": 0.4,
+      "roc_auc": 0.6771,
+      "train_time_s": 0.6
+    }
+  },
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Logistic Regression": {
+    "accuracy": 0.6098,
+    "f1_score": 0.0,
+    "roc_auc": 0.5483,
+    "train_time_s": 0.04,
+    "classification_report": "              precision    recall  f1-score   support\n\n Tidak Layak       0.61      1.00      0.76       400\n Layak Minum       0.00      0.00      0.00       256\n\n    accuracy                           0.61       656\n   macro avg       0.30      0.50      0.38       656\nweighted avg       0.37      0.61      0.46       656\n"
+  },
+  "Decision Tree": {
+    "accuracy": 0.6006,
+    "f1_score": 0.4739,
+    "roc_auc": 0.5755,
+    "train_time_s": 0.03,
+    "classification_report": "              precision    recall  f1-score   support\n\n Tidak Layak       0.67      0.69      0.68       400\n Layak Minum       0.49      0.46      0.47       256\n\n    accuracy                           0.60       656\n   macro avg       0.58      0.58      0.58       656\nweighted avg       0.60      0.60      0.60       656\n"
+  },
+  "Random Forest (Optuna)": {
+    "accuracy": 0.6753,
+    "f1_score": 0.41,
+    "roc_auc": 0.6708,
+    "train_time_s": 0.46,
+    "classification_report": "              precision    recall  f1-score   support\n\n Tidak Layak       0.67      0.92      0.78       400\n Layak Minum       0.70      0.29      0.41       256\n\n    accuracy                           0.68       656\n   macro avg       0.69      0.61      0.59       656\nweighted avg       0.68      0.68      0.63       656\n"
+  },
+  "XGBoost (Optuna)": {
+    "accuracy": 0.6753,
+    "f1_score": 0.4,
+    "roc_auc": 0.6782,
+    "train_time_s": 0.12,
+    "classification_report": "              precision    recall  f1-score   support\n\n Tidak Layak       0.67      0.93      0.78       400\n Layak Minum       0.72      0.28      0.40       256\n\n    accuracy                           0.68       656\n   macro avg       0.69      0.60      0.59       656\nweighted avg       0.69      0.68      0.63       656\n"
+  },
+  "Voting Ensemble": {
+    "accuracy": 0.6753,
+    "f1_score": 0.4,
+    "roc_auc": 0.6771,
+    "train_time_s": 0.6,
+    "classification_report": "              precision    recall  f1-score   support\n\n Tidak Layak       0.67      0.93      0.78       400\n Layak Minum       0.72      0.28      0.40       256\n\n    accuracy                           0.68       656\n   macro avg       0.69      0.60      0.59       656\nweighted avg       0.69      0.68      0.63       656\n"
+  }
+}
